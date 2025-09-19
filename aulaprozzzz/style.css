@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    background-image: url(foto.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-color 0.5s ease;
+}
+
+.container {
+    background-color: rgba(255,255,255,0.75);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 25px 35px;
+    box-shadow: 0 8px 32px 0 rgba(0,0,0,0.15);
+    border: 1px solid rgba(255,255,255,0.2);
+    max-width: 400px;
+}
+
+.container h1 {
+    font-size: 2.2rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.container p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
+.container #mensagem {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.container #util {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.container button {
+    width: 15vh;
+    height: 6vh;
+    background-color: #1175c7;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: all ease 0.3s;
+}
+
+.container button:hover {
+    background-color: #0f64aa;
+}
